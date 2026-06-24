@@ -1,0 +1,5 @@
+# 로컬 추론 전용 (CPU). macOS Apple Silicon / Linux x86_64 동작.
+# 학습은 requirements-train.txt 참조 (GPU 필요).
+
+llama-cpp-python>=0.3.2
+numpy>=1.26

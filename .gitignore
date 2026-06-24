@@ -1,0 +1,57 @@
+# --- 환경 변수 / 시크릿 ---
+.env
+.env.*
+*.key
+*.pem
+hf_token*
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# --- Node (혹시) ---
+node_modules/
+
+# --- 모델 체크포인트·산출물 (Git LFS 미사용) ---
+models/
+!models/.gitkeep
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.ckpt
+
+# --- 데이터 가공 결과 ---
+data/prepared/
+
+# --- 벤치/노트북 출력 ---
+notebooks/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+
+# --- docs 외부 산출물 (BENCHMARKS.md 는 생성 시 재작성되므로 untrack 권장) ---
+docs/.cache/
+
+# --- 프로젝트 정책 (CLAUDE.md 기본 규칙) ---
+# docs/ 폴더 자체는 추적하되 사용자 작성 가이드만 보존.

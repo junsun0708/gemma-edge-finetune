@@ -1,0 +1,14 @@
+# 학습용 (Colab T4 무료 GPU 또는 CUDA 11.8+ 로컬 GPU).
+# Gemma 3 1B + QLoRA 기준 16GB VRAM 충분.
+
+torch>=2.3
+transformers>=4.45
+peft>=0.13
+accelerate>=0.34
+bitsandbytes>=0.44
+datasets>=3.0
+sentencepiece>=0.2
+huggingface_hub>=0.25
+
+# Merge -> GGUF 변환 보조
+safetensors>=0.4
